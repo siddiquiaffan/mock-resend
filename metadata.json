@@ -1,0 +1,8 @@
+{
+  "name": "mock-resend",
+  "description": "Local mock Resend HTTP server and developer inspector covering all Resend APIs, modeled after stripe-mock.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
